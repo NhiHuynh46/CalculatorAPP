@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Light Mode Palette -->
+    <color name="bg_start">#F3E8FF</color>
+    <color name="bg_end">#E0F2FE</color>
+    <color name="display_card_bg">#E6FFFFFF</color>
+    <color name="display_card_shadow">#0D000000</color>
+    
+    <color name="number_btn_bg">#FFFFFF</color>
+    <color name="number_btn_text">#1E293B</color>
+    
+    <color name="operator_btn_bg">#E0E7FF</color>
+    <color name="operator_btn_text">#4F46E5</color>
+    
+    <color name="function_btn_bg">#F1F5F9</color>
+    <color name="function_btn_text">#475569</color>
+    
+    <color name="equal_btn_bg">#4F46E5</color>
+    <color name="equal_btn_text">#FFFFFF</color>
+    
+    <color name="ripple_color">#204F46E5</color>
+    <color name="equal_ripple_color">#33FFFFFF</color>
+    
+    <color name="text_expression">#0F172A</color>
+    <color name="text_result_preview">#64748B</color>
+    <color name="icon_color">#475569</color>
+</resources>
